@@ -1,6 +1,6 @@
 build_from:
-  amd64: ghcr.io/tandoorrecipes/recipes:2.7.6
-  aarch64: ghcr.io/tandoorrecipes/recipes:2.7.6
+  amd64: ghcr.io/tandoorrecipes/recipes:2.7.8
+  aarch64: ghcr.io/tandoorrecipes/recipes:2.7.8
 args:
   ORIGINAL_ENTRYPOINT: "/sbin/tini -- /opt/recipes/boot.sh"
   ORIGINAL_CMD: ""
