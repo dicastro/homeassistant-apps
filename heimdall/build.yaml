@@ -1,6 +1,6 @@
 build_from:
-  amd64: linuxserver/heimdall:2.8.6
-  aarch64: linuxserver/heimdall:2.8.6
+  amd64: linuxserver/heimdall:2.8.9
+  aarch64: linuxserver/heimdall:2.8.9
 args:
   ORIGINAL_ENTRYPOINT: "/init"
   ORIGINAL_CMD: ""
